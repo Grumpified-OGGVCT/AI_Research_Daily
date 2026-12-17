@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17T11:25:17.182003",
+  "date": "2026-12-17T17:31:55.813534",
   "patterns": {
     "multimodal_research": [
       {
@@ -883,6 +883,10 @@
       {
         "title": "Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation",
         "url": "https://arxiv.org/abs/2612.26883v1"
+      },
+      {
+        "title": "VisualInference/Matilda-Quokka-1-40B-MLX-5bit",
+        "url": "https://huggingface.co/VisualInference/Matilda-Quokka-1-40B-MLX-5bit"
       }
     ],
     "reasoning": [
@@ -1117,6 +1121,10 @@
       {
         "title": "Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation",
         "url": "https://arxiv.org/abs/2612.26883v1"
+      },
+      {
+        "title": "VisualInference/Matilda-Quokka-1-40B-MLX-5bit",
+        "url": "https://huggingface.co/VisualInference/Matilda-Quokka-1-40B-MLX-5bit"
       }
     ],
     "benchmarks": [
@@ -1511,6 +1519,10 @@
       {
         "title": "Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation",
         "url": "https://arxiv.org/abs/2612.26883v1"
+      },
+      {
+        "title": "SOTAagi2030/MyAwesomeModel-TestRepo",
+        "url": "https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo"
       }
     ]
   },
@@ -1547,13 +1559,13 @@
     },
     {
       "pattern": "vision_systems",
-      "observation": "81 independent papers",
+      "observation": "82 independent papers",
       "inference": "Strong convergence in Vision Systems - expect production adoption within 6-12 months",
       "confidence": "high"
     },
     {
       "pattern": "reasoning",
-      "observation": "58 independent papers",
+      "observation": "59 independent papers",
       "inference": "Strong convergence in Reasoning - expect production adoption within 6-12 months",
       "confidence": "high"
     },
@@ -1565,7 +1577,7 @@
     },
     {
       "pattern": "benchmarks",
-      "observation": "98 independent papers",
+      "observation": "99 independent papers",
       "inference": "Strong convergence in Benchmarks - expect production adoption within 6-12 months",
       "confidence": "high"
     }
@@ -1600,6 +1612,6 @@
   "stats": {
     "total_patterns": 6,
     "total_inferences": 9,
-    "total_papers": 375
+    "total_papers": 378
   }
 }
