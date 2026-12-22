@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-22T01:10:29.809384",
+  "patterns": {
+    "language_models": [
+      {
+        "title": "contextlab/gpt2-small-onnx-8bit",
+        "url": "https://huggingface.co/contextlab/gpt2-small-onnx-8bit"
+      },
+      {
+        "title": "contextlab/smollm2-135m-instruct-onnx-8bit",
+        "url": "https://huggingface.co/contextlab/smollm2-135m-instruct-onnx-8bit"
+      },
+      {
+        "title": "contextlab/smollm2-135m-onnx-8bit",
+        "url": "https://huggingface.co/contextlab/smollm2-135m-onnx-8bit"
+      }
+    ]
+  },
+  "inferences": [
+    {
+      "pattern": "language_models",
+      "observation": "3 related papers",
+      "inference": "Emerging interest in Language Models - monitor for breakthrough results",
+      "confidence": "medium"
+    }
+  ],
+  "research_trends": [],
+  "stats": {
+    "total_patterns": 1,
+    "total_inferences": 1,
+    "total_papers": 3
+  }
+}
