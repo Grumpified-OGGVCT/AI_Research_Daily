@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T09:09:23.719461",
+  "date": "2027-01-01T17:53:27.600243",
   "patterns": {
     "multimodal_research": [
       {
@@ -609,6 +609,14 @@
       {
         "title": "Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F",
         "url": "https://arxiv.org/abs/2612.50694v1"
+      },
+      {
+        "title": "xmarva/tfs-transformer-en-ru-distilled",
+        "url": "https://huggingface.co/xmarva/tfs-transformer-en-ru-distilled"
+      },
+      {
+        "title": "vardhan23v/tiny-shakespeare-gpt",
+        "url": "https://huggingface.co/vardhan23v/tiny-shakespeare-gpt"
       }
     ],
     "vision_systems": [
@@ -855,6 +863,10 @@
       {
         "title": "Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing",
         "url": "https://arxiv.org/abs/2612.50970v1"
+      },
+      {
+        "title": "Shio-Koube/moss-image-danbooru-512",
+        "url": "https://huggingface.co/Shio-Koube/moss-image-danbooru-512"
       }
     ],
     "reasoning": [
@@ -1425,13 +1437,13 @@
     },
     {
       "pattern": "language_models",
-      "observation": "90 independent papers",
+      "observation": "92 independent papers",
       "inference": "Strong convergence in Language Models - expect production adoption within 6-12 months",
       "confidence": "high"
     },
     {
       "pattern": "vision_systems",
-      "observation": "61 independent papers",
+      "observation": "62 independent papers",
       "inference": "Strong convergence in Vision Systems - expect production adoption within 6-12 months",
       "confidence": "high"
     },
@@ -1484,6 +1496,6 @@
   "stats": {
     "total_patterns": 6,
     "total_inferences": 9,
-    "total_papers": 346
+    "total_papers": 349
   }
 }
